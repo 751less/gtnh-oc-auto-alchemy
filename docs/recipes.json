@@ -1,0 +1,2602 @@
+{
+  "schemaVersion": 1,
+  "title": "Ballad of Alchemy - effective recipes (GTNH 2.9.3)",
+  "generatedAt": "2026-12-31",
+  "target": {
+    "instance": "GTNH 2.9.3",
+    "minecraft": "1.7.10",
+    "bloodMagic": "1.9.21",
+    "gtnhCoreMod": "2.9.108",
+    "gt5u": "5.09.54.279",
+    "etFuturumRequiem": "2.6.68",
+    "readOnly": true
+  },
+  "matchModel": {
+    "effect": "Final AlchemyRecipeRegistry.recipes list after Blood Magic base registration, GTNH CoreMod removals/registrations and EFR registration.",
+    "identity": [
+      "name (registry item id)",
+      "damage (metadata)"
+    ],
+    "ignoresNbt": true,
+    "wildcardDamage": 32767,
+    "inputOrder": "unordered",
+    "inputCounts": "Each entry is required; duplicate entries represent a multiplicity. Every current recipe entry has count 1.",
+    "matchingUsesOreDictionary": false,
+    "outputSample": "One item with output.item + output.damage. output.count is the produced stack size, not the number of samples.",
+    "orb": "TEWritingTable.findRecipe checks bloodOrbLevel. RitualEffectAutoAlchemy.getRecipeForItemStack used for sample lookup checks only the output item+damage, not the orb or inputs.",
+    "amountNeeded": "LP drained per progress point. Table progress reaches 100, so total table drain per craft is 100 * amountNeeded; acceleration changes ticks, not total LP.",
+    "registryOrder": "The order of this array is the effective AlchemyRecipeRegistry.recipes order. On duplicate inputs the table returns the first matching recipe; on duplicate outputs the ritual sample returns the first recipe for that output. This data has neither ambiguity."
+  },
+  "modificationSummary": {
+    "baseRegistrations": 59,
+    "removedBaseRecipes": 40,
+    "removedBaseOutputs": 39,
+    "survivingBaseRecipes": 19,
+    "coreModRegistrations": 40,
+    "coreModReplacementRecipes": 39,
+    "coreModNewRecipes": 1,
+    "efrRegistrations": 1,
+    "efrNewRecipes": 1,
+    "effectiveRecipeCount": 60,
+    "coreModNewOutput": "AWWayofTime:largeBloodStoneBrick@0",
+    "efrNewOutput": "etfuturum:shulker_shell@0"
+  },
+  "bloodOrbs": [
+    {
+      "level": 1,
+      "item": "AWWayofTime:weakBloodOrb",
+      "label": "Weak Blood Orb"
+    },
+    {
+      "level": 2,
+      "item": "AWWayofTime:apprenticeBloodOrb",
+      "label": "Apprentice Blood Orb"
+    },
+    {
+      "level": 3,
+      "item": "AWWayofTime:magicianBloodOrb",
+      "label": "Magician Blood Orb"
+    },
+    {
+      "level": 4,
+      "item": "AWWayofTime:masterBloodOrb",
+      "label": "Master Blood Orb"
+    },
+    {
+      "level": 5,
+      "item": "AWWayofTime:archmageBloodOrb",
+      "label": "Archmage Blood Orb"
+    },
+    {
+      "level": 6,
+      "item": "AWWayofTime:transcendentBloodOrb",
+      "label": "Transcendent Blood Orb"
+    }
+  ],
+  "recipeCount": 60,
+  "recipes": [
+    {
+      "id": "r001",
+      "order": 1,
+      "output": {
+        "item": "minecraft:gunpowder",
+        "damage": 0,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 2,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 1711,
+      "sourceIndex": 25
+    },
+    {
+      "id": "r002",
+      "order": 2,
+      "output": {
+        "item": "minecraft:flint",
+        "damage": 0,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "minecraft:gravel",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3113,
+      "sourceIndex": 40
+    },
+    {
+      "id": "r003",
+      "order": 3,
+      "output": {
+        "item": "minecraft:grass",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:dirt",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:wheat_seeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:wheat_seeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 2,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3118,
+      "sourceIndex": 41
+    },
+    {
+      "id": "r004",
+      "order": 4,
+      "output": {
+        "item": "minecraft:bread",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:wheat",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:sugar",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3130,
+      "sourceIndex": 43
+    },
+    {
+      "id": "r005",
+      "order": 5,
+      "output": {
+        "item": "minecraft:sand",
+        "damage": 0,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "minecraft:cobblestone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3140,
+      "sourceIndex": 45
+    },
+    {
+      "id": "r006",
+      "order": 6,
+      "output": {
+        "item": "minecraft:clay",
+        "damage": 0,
+        "count": 4
+      },
+      "inputs": [
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 2,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3145,
+      "sourceIndex": 46
+    },
+    {
+      "id": "r007",
+      "order": 7,
+      "output": {
+        "item": "minecraft:string",
+        "damage": 0,
+        "count": 4
+      },
+      "inputs": [
+        {
+          "item": "minecraft:wool",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3153,
+      "sourceIndex": 47
+    },
+    {
+      "id": "r008",
+      "order": 8,
+      "output": {
+        "item": "minecraft:gravel",
+        "damage": 0,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "minecraft:stone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3158,
+      "sourceIndex": 48
+    },
+    {
+      "id": "r009",
+      "order": 9,
+      "output": {
+        "item": "minecraft:obsidian",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:lava_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3163,
+      "sourceIndex": 49
+    },
+    {
+      "id": "r010",
+      "order": 10,
+      "output": {
+        "item": "minecraft:paper",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:reeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3169,
+      "sourceIndex": 50
+    },
+    {
+      "id": "r011",
+      "order": 11,
+      "output": {
+        "item": "minecraft:soul_sand",
+        "damage": 0,
+        "count": 3
+      },
+      "inputs": [
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 3,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3170,
+      "sourceIndex": 51
+    },
+    {
+      "id": "r012",
+      "order": 12,
+      "output": {
+        "item": "minecraft:mycelium",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:grass",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:brown_mushroom",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:red_mushroom",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 5,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3176,
+      "sourceIndex": 52
+    },
+    {
+      "id": "r013",
+      "order": 13,
+      "output": {
+        "item": "minecraft:ice",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:snowball",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 2,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3182,
+      "sourceIndex": 53
+    },
+    {
+      "id": "r014",
+      "order": 14,
+      "output": {
+        "item": "minecraft:potion",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glass_bottle",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:cactus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3187,
+      "sourceIndex": 54
+    },
+    {
+      "id": "r015",
+      "order": 15,
+      "output": {
+        "item": "minecraft:water_bucket",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:cactus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3192,
+      "sourceIndex": 55
+    },
+    {
+      "id": "r016",
+      "order": 16,
+      "output": {
+        "item": "minecraft:glass_bottle",
+        "damage": 0,
+        "count": 3
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        },
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3197,
+      "sourceIndex": 56
+    },
+    {
+      "id": "r017",
+      "order": 17,
+      "output": {
+        "item": "minecraft:ghast_tear",
+        "damage": 0,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "minecraft:ghast_tear",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 5,
+      "amountNeeded": 100,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3202,
+      "sourceIndex": 57
+    },
+    {
+      "id": "r018",
+      "order": 18,
+      "output": {
+        "item": "minecraft:coal",
+        "damage": 0,
+        "count": 5
+      },
+      "inputs": [
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 1,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3208,
+      "sourceIndex": 58
+    },
+    {
+      "id": "r019",
+      "order": 19,
+      "output": {
+        "item": "minecraft:clay_ball",
+        "damage": 0,
+        "count": 4
+      },
+      "inputs": [
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 5,
+      "source": "bloodmagic_base",
+      "origin": "bloodmagic_base_surviving",
+      "sourceLine": 3215,
+      "sourceIndex": 59
+    },
+    {
+      "id": "r020",
+      "order": 20,
+      "output": {
+        "item": "AWWayofTime:largeBloodStoneBrick",
+        "damage": 0,
+        "count": 4
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 25,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_new",
+      "sourceLine": 4456,
+      "sourceIndex": 1
+    },
+    {
+      "id": "r021",
+      "order": 21,
+      "output": {
+        "item": "AWWayofTime:simpleCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "Thaumcraft:ItemEssence",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "Genetics:misc",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 5,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4464,
+      "sourceIndex": 2
+    },
+    {
+      "id": "r022",
+      "order": 22,
+      "output": {
+        "item": "AWWayofTime:crystallos",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "BiomesOPlenty:hardIce",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4471,
+      "sourceIndex": 3
+    },
+    {
+      "id": "r023",
+      "order": 23,
+      "output": {
+        "item": "AWWayofTime:sanctus",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2351,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2890,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4480,
+      "sourceIndex": 4
+    },
+    {
+      "id": "r024",
+      "order": 24,
+      "output": {
+        "item": "AWWayofTime:weakFillingAgent",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4489,
+      "sourceIndex": 5
+    },
+    {
+      "id": "r025",
+      "order": 25,
+      "output": {
+        "item": "AWWayofTime:weakBindingAgent",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2020,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2805,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2805,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4496,
+      "sourceIndex": 6
+    },
+    {
+      "id": "r026",
+      "order": 26,
+      "output": {
+        "item": "AWWayofTime:mundaneLengtheningCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4505,
+      "sourceIndex": 7
+    },
+    {
+      "id": "r027",
+      "order": 27,
+      "output": {
+        "item": "AWWayofTime:averageLengtheningCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 60,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4513,
+      "sourceIndex": 8
+    },
+    {
+      "id": "r028",
+      "order": 28,
+      "output": {
+        "item": "AWWayofTime:greaterLengtheningCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 80,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4521,
+      "sourceIndex": 9
+    },
+    {
+      "id": "r029",
+      "order": 29,
+      "output": {
+        "item": "AWWayofTime:mundanePowerCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4529,
+      "sourceIndex": 10
+    },
+    {
+      "id": "r030",
+      "order": 30,
+      "output": {
+        "item": "AWWayofTime:averagePowerCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 60,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4538,
+      "sourceIndex": 11
+    },
+    {
+      "id": "r031",
+      "order": 31,
+      "output": {
+        "item": "AWWayofTime:greaterPowerCatalyst",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 80,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4546,
+      "sourceIndex": 12
+    },
+    {
+      "id": "r032",
+      "order": 32,
+      "output": {
+        "item": "AWWayofTime:standardBindingAgent",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:sanctus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:crystallos",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4554,
+      "sourceIndex": 13
+    },
+    {
+      "id": "r033",
+      "order": 33,
+      "output": {
+        "item": "AWWayofTime:aether",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "EMT:EMTItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4562,
+      "sourceIndex": 14
+    },
+    {
+      "id": "r034",
+      "order": 34,
+      "output": {
+        "item": "minecraft:web",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 5,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4570,
+      "sourceIndex": 15
+    },
+    {
+      "id": "r035",
+      "order": 35,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 5,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 5,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4577,
+      "sourceIndex": 16
+    },
+    {
+      "id": "r036",
+      "order": 36,
+      "output": {
+        "item": "minecraft:leather",
+        "damage": 0,
+        "count": 3
+      },
+      "inputs": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 6,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4584,
+      "sourceIndex": 17
+    },
+    {
+      "id": "r037",
+      "order": 37,
+      "output": {
+        "item": "minecraft:fire_charge",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2535,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 1,
+      "amountNeeded": 9,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4591,
+      "sourceIndex": 18
+    },
+    {
+      "id": "r038",
+      "order": 38,
+      "output": {
+        "item": "AWWayofTime:incendium",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2541,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 1347,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2807,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4598,
+      "sourceIndex": 19
+    },
+    {
+      "id": "r039",
+      "order": 39,
+      "output": {
+        "item": "AWWayofTime:magicales",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "Thaumcraft:ItemResource",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "Thaumcraft:ItemResource",
+          "damage": 14,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2330,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4607,
+      "sourceIndex": 20
+    },
+    {
+      "id": "r040",
+      "order": 40,
+      "output": {
+        "item": "AWWayofTime:crepitous",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:blankSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:blankSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4616,
+      "sourceIndex": 21
+    },
+    {
+      "id": "r041",
+      "order": 41,
+      "output": {
+        "item": "AWWayofTime:terrae",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "appliedenergistics2:item.ItemMultiMaterial",
+          "damage": 45,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2935,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2936,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2804,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4624,
+      "sourceIndex": 22
+    },
+    {
+      "id": "r042",
+      "order": 42,
+      "output": {
+        "item": "AWWayofTime:aquasalus",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "Natura:waterdrop",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2543,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2543,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4633,
+      "sourceIndex": 23
+    },
+    {
+      "id": "r043",
+      "order": 43,
+      "output": {
+        "item": "AWWayofTime:tennebrae",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2804,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2535,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2536,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2538,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4641,
+      "sourceIndex": 24
+    },
+    {
+      "id": "r044",
+      "order": 44,
+      "output": {
+        "item": "AWWayofTime:activationCrystal",
+        "damage": 1,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:activationCrystal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:demonBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 500,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4650,
+      "sourceIndex": 25
+    },
+    {
+      "id": "r045",
+      "order": 45,
+      "output": {
+        "item": "AWWayofTime:standardFillingAgent",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:weakFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4658,
+      "sourceIndex": 26
+    },
+    {
+      "id": "r046",
+      "order": 46,
+      "output": {
+        "item": "AWWayofTime:enhancedFillingAgent",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:crystallos",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:sanctus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 60,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4664,
+      "sourceIndex": 27
+    },
+    {
+      "id": "r047",
+      "order": 47,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 3,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 15,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4671,
+      "sourceIndex": 28
+    },
+    {
+      "id": "r048",
+      "order": 48,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 4,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 5,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 1086,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 30,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4678,
+      "sourceIndex": 29
+    },
+    {
+      "id": "r049",
+      "order": 49,
+      "output": {
+        "item": "AWWayofTime:itemComplexSpellCrystal",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:blankSpell",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "dreamcraft:EngravedGoldChip",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "dreamcraft:EngravedDiamondCrystalChip",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 150,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4687,
+      "sourceIndex": 30
+    },
+    {
+      "id": "r050",
+      "order": 50,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 15,
+        "count": 2
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 4,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4695,
+      "sourceIndex": 31
+    },
+    {
+      "id": "r051",
+      "order": 51,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 16,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:demonicSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 5,
+      "amountNeeded": 60,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4702,
+      "sourceIndex": 32
+    },
+    {
+      "id": "r052",
+      "order": 52,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 17,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 27,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 5,
+      "amountNeeded": 120,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4709,
+      "sourceIndex": 33
+    },
+    {
+      "id": "r053",
+      "order": 53,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 30,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 17,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 27,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 6,
+      "amountNeeded": 250,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4717,
+      "sourceIndex": 34
+    },
+    {
+      "id": "r054",
+      "order": 54,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 0,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "TGregworks:tGregToolPartArrowHead",
+          "damage": 1520,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "TGregworks:tGregToolPartArrowHead",
+          "damage": 1520,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4726,
+      "sourceIndex": 35,
+      "notes": [
+        "TGregworks:tGregToolPartArrowHead@1520 inputs were created with NBT {material:\"Titanium\"}; alchemy matching ignores NBT, so any NBT on the same item+damage still matches."
+      ]
+    },
+    {
+      "id": "r055",
+      "order": 55,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 1,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:tennebrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:tennebrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "witchery:ingredient",
+          "damage": 56,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "witchery:ingredient",
+          "damage": 56,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4744,
+      "sourceIndex": 36
+    },
+    {
+      "id": "r056",
+      "order": 56,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 2,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2542,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2542,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 20,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4751,
+      "sourceIndex": 37
+    },
+    {
+      "id": "r057",
+      "order": 57,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 6,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2346,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2346,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "dreamcraft:ChargedCertusQuartzDust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "dreamcraft:ChargedCertusQuartzDust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4759,
+      "sourceIndex": 38
+    },
+    {
+      "id": "r058",
+      "order": 58,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 7,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2379,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2379,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4767,
+      "sourceIndex": 39
+    },
+    {
+      "id": "r059",
+      "order": 59,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 8,
+        "count": 1
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "IC2:itemDust2",
+          "damage": 2,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "IC2:itemDust2",
+          "damage": 2,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2367,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2367,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 3,
+      "amountNeeded": 40,
+      "source": "gtnh_coremod",
+      "origin": "gtnh_coremod_replacement",
+      "sourceLine": 4776,
+      "sourceIndex": 40
+    },
+    {
+      "id": "r060",
+      "order": 60,
+      "output": {
+        "item": "etfuturum:shulker_shell",
+        "damage": 0,
+        "count": 8
+      },
+      "inputs": [
+        {
+          "item": "thaumicbases:thauminiteHelmet",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2406,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "ThaumicHorizons:golemPowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2208,
+          "count": 1,
+          "wildcard": false
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false
+        }
+      ],
+      "bloodOrbLevel": 2,
+      "amountNeeded": 10,
+      "source": "gtnh_efr",
+      "origin": "gtnh_efr_new",
+      "sourceLine": 1444,
+      "sourceIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,5834 @@
+{
+  "schemaVersion": 1,
+  "title": "Ballad of Alchemy - recipe modification audit",
+  "generatedAt": "2026-12-31",
+  "target": {
+    "instance": "GTNH 2.9.3",
+    "minecraft": "1.7.10",
+    "bloodMagic": "1.9.21",
+    "gtnhCoreMod": "2.9.108",
+    "gt5u": "5.09.54.279",
+    "etFuturumRequiem": "2.6.68",
+    "readOnly": true
+  },
+  "jars": {
+    "main": [
+      {
+        "role": "BloodMagic",
+        "modId": "AWWayofTime",
+        "file": "BloodMagic-1.9.21.jar",
+        "version": "1.9.21",
+        "size": 9575607,
+        "sha256": "4f0020b3787501fdd28142582f52303aea054fc3241b8c5db62f110f29bf62be",
+        "sourceRepo": "https://github.com/GTNewHorizons/BloodMagic",
+        "sourceTag": "1.9.21",
+        "sourceCommit": "85e59ee901b90378c7487ef7ed22970736912936"
+      },
+      {
+        "role": "GTNH CoreMod",
+        "modId": "dreamcraft",
+        "file": "GTNewHorizonsCoreMod-2.9.108.jar",
+        "version": "2.9.108",
+        "size": 48449570,
+        "sha256": "033fbe30911500b24cb6dd2d6bbe4bed4757975c4fb8c2010ab14c22007b7f11",
+        "sourceRepo": "https://github.com/GTNewHorizons/NewHorizonsCoreMod",
+        "sourceTag": "2.9.108",
+        "sourceCommit": "e9ea4dc11439035cf601eb1dfad7bd70f0bd5963"
+      },
+      {
+        "role": "GT5-Unofficial",
+        "modId": "gregtech",
+        "file": "gregtech-5.09.54.279.jar",
+        "version": "5.09.54.279",
+        "size": 69008017,
+        "sha256": "2a41d8fb2efa751d8e00db95ad137d459526084010dac2818d8fd295c3c48071",
+        "sourceRepo": "https://github.com/GTNewHorizons/GT5-Unofficial",
+        "sourceTag": "5.09.54.279",
+        "sourceCommit": "ce34dd2936a93ef72e6e333b15e5cbf5508215d8"
+      },
+      {
+        "role": "Et Futurum Requiem",
+        "modId": "etfuturum",
+        "file": "etfuturum-2.6.68-GTNH.jar",
+        "version": "2.6.68",
+        "size": 5512614,
+        "sha256": "d36097451d76729b289bb3507ea7def3d34161dfc31d0f1d4f4eef531f22b1cb"
+      }
+    ],
+    "supporting": [
+      {
+        "file": "Thaumcraft-1.7.10-4.2.3.5.jar",
+        "size": 12565807,
+        "sha256": "3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be",
+        "usedFor": "Thaumcraft item names / meta"
+      },
+      {
+        "file": "appliedenergistics2-rv3-beta-1104-GTNH.jar",
+        "size": 5103426,
+        "sha256": "b75e8eef374eb9e0139e72491ab603fd15b1507dd0f856417badef3954081303",
+        "usedFor": "AE2 item name / meta"
+      },
+      {
+        "file": "industrialcraft-2-2.2.828-experimental.jar",
+        "size": 5633947,
+        "sha256": "de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6",
+        "usedFor": "IC2 item name"
+      },
+      {
+        "file": "binnie-mods-2.6.54.jar",
+        "size": 4257518,
+        "sha256": "c635e0ccb8ad4595d3e9d290bf729ada554c4b38f19556b1b5f469ac9807f003",
+        "usedFor": "Genetics misc item / meta"
+      },
+      {
+        "file": "TGregworks-1.7.10-GTNH-1.0.34.jar",
+        "size": 67728,
+        "sha256": "2ec79a3ff66d91be086fe425deacebda0d2f12e2aa08d7ea08d07b0f0b39745f",
+        "usedFor": "TGregworks tool part item"
+      },
+      {
+        "file": "witchery-1.7.10-0.24.1.jar",
+        "size": 7009956,
+        "sha256": "68c331f624cea6c0827a31e96a6dce2e75461227c42da70f11ba765a8c6a8cec",
+        "usedFor": "Witchery ingredient item"
+      },
+      {
+        "file": "Thaumic-Based-1.9.24.jar",
+        "size": 1639662,
+        "sha256": "6274475160b9ce325227366dcd763bbf2110e63a7a930273b83a4192e0b1fbc2",
+        "usedFor": "Thaumic Bases helmet"
+      },
+      {
+        "file": "ThaumicHorizons-1.8.30.jar",
+        "size": 2737467,
+        "sha256": "bf5aea5185490156ab18e3d5f57c07e0f300a1d325f45a5206ff84eabf4e841d",
+        "usedFor": "Thaumic Horizons golem powder"
+      },
+      {
+        "file": "Natura-2.8.26.jar",
+        "size": 885166,
+        "sha256": "dd5119a8023f9b2fe2ba39341903ac5cf3fa5c8ba0f6ebcfd11214ab6ecdb689",
+        "usedFor": "Natura waterdrop"
+      },
+      {
+        "file": "BiomesOPlenty-1.7.10-2.1.0.2308-universal.jar",
+        "size": 5755198,
+        "sha256": "5382d1c156c871c896b6cebd036b80f58ceaff36b09d416b113f32884b7b4a2a",
+        "usedFor": "Biomes O' Plenty hardIce"
+      },
+      {
+        "file": "EMT-1.7.27.jar",
+        "size": 1474597,
+        "sha256": "94f320e8b75e59c7d75e70807783dc3f7ec443865cd50e52b2a3b96aa720d39c",
+        "usedFor": "Electro-Magic Tools EMTItems"
+      }
+    ]
+  },
+  "summary": {
+    "baseRegistrations": 59,
+    "removedBaseRecipes": 40,
+    "removedBaseOutputs": 39,
+    "survivingBaseRecipes": 19,
+    "coreModRegistrations": 40,
+    "coreModReplacementRecipes": 39,
+    "coreModNewRecipes": 1,
+    "efrRegistrations": 1,
+    "efrNewRecipes": 1,
+    "effectiveRecipeCount": 60,
+    "coreModNewOutput": "AWWayofTime:largeBloodStoneBrick@0",
+    "efrNewOutput": "etfuturum:shulker_shell@0",
+    "removedBaseIndices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      44
+    ],
+    "survivingBaseIndices": [
+      25,
+      40,
+      41,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "removalCalls": 39,
+    "removalCallsRemovingMultipleRecipes": [
+      {
+        "scriptLine": 294,
+        "outputExpr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 1)",
+        "output": {
+          "item": "AWWayofTime:activationCrystal",
+          "damage": 1,
+          "countArg": 1
+        },
+        "matchedBaseIndices": [
+          22,
+          23
+        ],
+        "removedBaseRecipes": 2
+      }
+    ],
+    "removedBaseIndicesWithoutReplacement": []
+  },
+  "verification": {
+    "scriptScan": {
+      "scriptsDir": ".minecraft/scripts",
+      "scriptsDirFiles": 0,
+      "saveScriptsDir": ".minecraft/saves/<world>/scripts",
+      "saveScriptsDirFiles": 0,
+      "zsFilesExcludingTxLoader": 0,
+      "conclusion": "No Minetweaker/CraftTweaker scripts exist in this instance; changes are made in Java by GTNH CoreMod."
+    },
+    "minetweakerLog": {
+      "file": ".minecraft/logs/minetweaker.log",
+      "observed": "Batch Remove 0 recipes"
+    },
+    "runtimeLog": {
+      "file": ".minecraft/logs/fml-client-latest.log",
+      "loadedBloodMagicScript": "[10:32:07] [Client thread/INFO] [dreamcraft/dreamcraft]: Loaded Blood Magic script in 15490400 ns (15 ms).",
+      "loadedEfrScript": "[10:32:07] [Client thread/INFO] [dreamcraft/dreamcraft]: Loaded Et Futurum Requiem script in 12971800 ns (12 ms)."
+    },
+    "bytecodeCallSites": {
+      "bloodMagicBaseRegisterRecipe": 59,
+      "scriptBloodMagicRegisterRecipe": 40,
+      "scriptBloodMagicRemoveAlchemyRecipe": 39,
+      "scriptEfrRegisterRecipe": 1
+    },
+    "loadOrder": [
+      "Blood Magic registers 59 base recipes during mod initialization.",
+      "GTNH CoreMod runs ScriptLoader in FMLPostInitializationEvent. ScriptBloodMagic is script #45 in the loader; it removes 40 base recipes and registers 40.",
+      "ScriptEFR is script #57 and registers 1 more recipe.",
+      "Effective AlchemyRecipeRegistry.recipes order = 19 surviving base recipes (original order), then 40 ScriptBloodMagic recipes (source order), then 1 ScriptEFR recipe."
+    ],
+    "modJarScan": {
+      "method": "Scanned every top-level mod jar class for references to BloodMagic alchemy classes and counted CoreMod call sites in bytecode.",
+      "alchemyWriters": [
+        "BloodMagic-1.9.21.jar",
+        "GTNewHorizonsCoreMod-2.9.108.jar"
+      ],
+      "readOnlyIntegrations": [
+        "aspectrecipeindex-1.1.8.jar (NEI viewer)",
+        "gtnhplanner-0.2.0-beta.3-zh_CN.jar (NEI/data provider)"
+      ],
+      "coreModOtherCallers": "ScriptBloodArsenal and ScriptForbiddenMagic call only BloodMagicHelper.removeAltarRecipe/removeBindingRecipe, never removeAlchemyRecipe.",
+      "removalSemantics": "BloodMagicHelper.removeAlchemyRecipe uses GTUtility.areStacksEqual(result, output, true): item + metadata (wildcard-aware), stack size and NBT ignored."
+    }
+  },
+  "removals": [
+    {
+      "scriptLine": 260,
+      "outputExpr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:simpleCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        3
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 261,
+      "outputExpr": "getModItem(BloodMagic.ID, \"crystallos\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:crystallos",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        8
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 262,
+      "outputExpr": "getModItem(BloodMagic.ID, \"sanctus\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:sanctus",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        6
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 263,
+      "outputExpr": "getModItem(BloodMagic.ID, \"weakFillingAgent\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:weakFillingAgent",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        19
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 265,
+      "outputExpr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:weakBindingAgent",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        1
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 266,
+      "outputExpr": "getModItem(BloodMagic.ID, \"standardBindingAgent\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:standardBindingAgent",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        2
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 267,
+      "outputExpr": "getModItem(BloodMagic.ID, \"mundaneLengtheningCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:mundaneLengtheningCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        14
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 268,
+      "outputExpr": "getModItem(BloodMagic.ID, \"averageLengtheningCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:averageLengtheningCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        16
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 269,
+      "outputExpr": "getModItem(BloodMagic.ID, \"greaterLengtheningCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:greaterLengtheningCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        18
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 270,
+      "outputExpr": "getModItem(BloodMagic.ID, \"mundanePowerCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:mundanePowerCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        13
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 271,
+      "outputExpr": "getModItem(BloodMagic.ID, \"averagePowerCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:averagePowerCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        15
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 272,
+      "outputExpr": "getModItem(BloodMagic.ID, \"greaterPowerCatalyst\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:greaterPowerCatalyst",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        17
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 274,
+      "outputExpr": "getModItem(BloodMagic.ID, \"aether\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:aether",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        5
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 275,
+      "outputExpr": "getModItem(Minecraft.ID, \"web\", 1, 0)",
+      "output": {
+        "item": "minecraft:web",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        24
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 276,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 5)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 5,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        31
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 277,
+      "outputExpr": "getModItem(Minecraft.ID, \"leather\", 1, 0)",
+      "output": {
+        "item": "minecraft:leather",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        42
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 278,
+      "outputExpr": "getModItem(Minecraft.ID, \"fire_charge\", 1, 0)",
+      "output": {
+        "item": "minecraft:fire_charge",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        44
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 280,
+      "outputExpr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:incendium",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        4
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 281,
+      "outputExpr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:magicales",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        12
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 282,
+      "outputExpr": "getModItem(BloodMagic.ID, \"crepitous\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:crepitous",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        7
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 283,
+      "outputExpr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:terrae",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        9
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 284,
+      "outputExpr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:aquasalus",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        10
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 285,
+      "outputExpr": "getModItem(BloodMagic.ID, \"tennebrae\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:tennebrae",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        11
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 294,
+      "outputExpr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 1)",
+      "output": {
+        "item": "AWWayofTime:activationCrystal",
+        "damage": 1,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        22,
+        23
+      ],
+      "removedBaseRecipes": 2
+    },
+    {
+      "scriptLine": 295,
+      "outputExpr": "getModItem(BloodMagic.ID, \"standardFillingAgent\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:standardFillingAgent",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        20
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 296,
+      "outputExpr": "getModItem(BloodMagic.ID, \"enhancedFillingAgent\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:enhancedFillingAgent",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        21
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 299,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 3,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        26
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 300,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 4)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 4,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        30
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 301,
+      "outputExpr": "getModItem(BloodMagic.ID, \"itemComplexSpellCrystal\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:itemComplexSpellCrystal",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        38
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 303,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 15)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 15,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        35
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 304,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 16)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 16,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        36
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 305,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 17)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 17,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        37
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 306,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 30)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 30,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        39
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 307,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 0)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 0,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        27
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 308,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 1)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 1,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        28
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 309,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 2)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 2,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        29
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 310,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 6)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 6,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        32
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 311,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 7)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 7,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        33
+      ],
+      "removedBaseRecipes": 1
+    },
+    {
+      "scriptLine": 312,
+      "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 8)",
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 8,
+        "countArg": 1
+      },
+      "matchedBaseIndices": [
+        34
+      ],
+      "removedBaseRecipes": 1
+    }
+  ],
+  "baseRegistrations": [
+    {
+      "baseIndex": 1,
+      "sourceLine": 1567,
+      "output": {
+        "item": "AWWayofTime:weakBindingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.weakBindingAgent)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:clay_ball",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.clay_ball)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 265,
+          "outputExpr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r025"
+    },
+    {
+      "baseIndex": 2,
+      "sourceLine": 1572,
+      "output": {
+        "item": "AWWayofTime:standardBindingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.standardBindingAgent)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.weakBindingAgent)"
+        },
+        {
+          "item": "AWWayofTime:sanctus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "sanctusStack"
+        },
+        {
+          "item": "AWWayofTime:crystallos",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.crystallos)"
+        }
+      ],
+      "amountNeeded": 15,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 266,
+          "outputExpr": "getModItem(BloodMagic.ID, \"standardBindingAgent\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r032"
+    },
+    {
+      "baseIndex": 3,
+      "sourceLine": 1578,
+      "output": {
+        "item": "AWWayofTime:simpleCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "simpleCatalystStack"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:sugar",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "sugarStack"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.gunpowder)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 260,
+          "outputExpr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r021"
+    },
+    {
+      "baseIndex": 4,
+      "sourceLine": 1584,
+      "output": {
+        "item": "AWWayofTime:incendium",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.incendium)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:lava_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "lavaBucketStack"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.blaze_powder)"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.blaze_powder)"
+        },
+        {
+          "item": "minecraft:netherrack",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.netherrack)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 280,
+          "outputExpr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r038"
+    },
+    {
+      "baseIndex": 5,
+      "sourceLine": 1590,
+      "output": {
+        "item": "AWWayofTime:aether",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.aether)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "featherStack"
+        },
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "featherStack"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "ghastTearStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 274,
+          "outputExpr": "getModItem(BloodMagic.ID, \"aether\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r033"
+    },
+    {
+      "baseIndex": 6,
+      "sourceLine": 1595,
+      "output": {
+        "item": "AWWayofTime:sanctus",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.sanctus)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:gold_nugget",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.gold_nugget)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "glassStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 262,
+          "outputExpr": "getModItem(BloodMagic.ID, \"sanctus\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r023"
+    },
+    {
+      "baseIndex": 7,
+      "sourceLine": 1601,
+      "output": {
+        "item": "AWWayofTime:crepitous",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.crepitous)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.gunpowder)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.gunpowder)"
+        },
+        {
+          "item": "minecraft:cobblestone",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "cobblestoneStack"
+        },
+        {
+          "item": "minecraft:cobblestone",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "cobblestoneStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 282,
+          "outputExpr": "getModItem(BloodMagic.ID, \"crepitous\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r040"
+    },
+    {
+      "baseIndex": 8,
+      "sourceLine": 1607,
+      "output": {
+        "item": "AWWayofTime:crystallos",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.crystallos)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:ice",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.ice)"
+        },
+        {
+          "item": "minecraft:ice",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.ice)"
+        },
+        {
+          "item": "minecraft:snow",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.snow)"
+        },
+        {
+          "item": "minecraft:snow",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.snow)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 261,
+          "outputExpr": "getModItem(BloodMagic.ID, \"crystallos\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r022"
+    },
+    {
+      "baseIndex": 9,
+      "sourceLine": 1613,
+      "output": {
+        "item": "AWWayofTime:terrae",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.terrae)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:dirt",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.dirt)"
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        },
+        {
+          "item": "minecraft:obsidian",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "obsidianStack"
+        },
+        {
+          "item": "minecraft:obsidian",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "obsidianStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 283,
+          "outputExpr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r041"
+    },
+    {
+      "baseIndex": 10,
+      "sourceLine": 1619,
+      "output": {
+        "item": "AWWayofTime:aquasalus",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.aquasalus)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.dye, 1, 0)"
+        },
+        {
+          "item": "minecraft:potion",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.potionitem, 1, 0)"
+        },
+        {
+          "item": "minecraft:potion",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.potionitem, 1, 0)"
+        },
+        {
+          "item": "minecraft:potion",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.potionitem, 1, 0)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 284,
+          "outputExpr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r042"
+    },
+    {
+      "baseIndex": 11,
+      "sourceLine": 1626,
+      "output": {
+        "item": "AWWayofTime:tennebrae",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.tennebrae)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal)"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal)"
+        },
+        {
+          "item": "minecraft:obsidian",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.obsidian)"
+        },
+        {
+          "item": "minecraft:clay_ball",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.clay_ball)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 285,
+          "outputExpr": "getModItem(BloodMagic.ID, \"tennebrae\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r043"
+    },
+    {
+      "baseIndex": 12,
+      "sourceLine": 1632,
+      "output": {
+        "item": "AWWayofTime:magicales",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.magicales)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.gunpowder)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.glowstone_dust)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.glowstone_dust)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 281,
+          "outputExpr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r039"
+    },
+    {
+      "baseIndex": 13,
+      "sourceLine": 1638,
+      "output": {
+        "item": "AWWayofTime:mundanePowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.mundanePowerCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.weakBindingAgent)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 270,
+          "outputExpr": "getModItem(BloodMagic.ID, \"mundanePowerCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r029"
+    },
+    {
+      "baseIndex": 14,
+      "sourceLine": 1644,
+      "output": {
+        "item": "AWWayofTime:mundaneLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.mundaneLengtheningCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.weakBindingAgent)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 267,
+          "outputExpr": "getModItem(BloodMagic.ID, \"mundaneLengtheningCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r026"
+    },
+    {
+      "baseIndex": 15,
+      "sourceLine": 1650,
+      "output": {
+        "item": "AWWayofTime:averagePowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.averagePowerCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.mundanePowerCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.mundanePowerCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.standardBindingAgent)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 271,
+          "outputExpr": "getModItem(BloodMagic.ID, \"averagePowerCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r030"
+    },
+    {
+      "baseIndex": 16,
+      "sourceLine": 1656,
+      "output": {
+        "item": "AWWayofTime:averageLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.averageLengtheningCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.mundaneLengtheningCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.mundaneLengtheningCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.standardBindingAgent)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 268,
+          "outputExpr": "getModItem(BloodMagic.ID, \"averageLengtheningCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r027"
+    },
+    {
+      "baseIndex": 17,
+      "sourceLine": 1663,
+      "output": {
+        "item": "AWWayofTime:greaterPowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.greaterPowerCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.averagePowerCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.averagePowerCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.incendium)"
+        }
+      ],
+      "amountNeeded": 30,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 272,
+          "outputExpr": "getModItem(BloodMagic.ID, \"greaterPowerCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r031"
+    },
+    {
+      "baseIndex": 18,
+      "sourceLine": 1669,
+      "output": {
+        "item": "AWWayofTime:greaterLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.greaterLengtheningCatalyst)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.averageLengtheningCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.averageLengtheningCatalyst)"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.aquasalus)"
+        }
+      ],
+      "amountNeeded": 30,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 269,
+          "outputExpr": "getModItem(BloodMagic.ID, \"greaterLengtheningCatalyst\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r028"
+    },
+    {
+      "baseIndex": 19,
+      "sourceLine": 1675,
+      "output": {
+        "item": "AWWayofTime:weakFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.weakFillingAgent)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.nether_wart)"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 263,
+          "outputExpr": "getModItem(BloodMagic.ID, \"weakFillingAgent\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r024"
+    },
+    {
+      "baseIndex": 20,
+      "sourceLine": 1681,
+      "output": {
+        "item": "AWWayofTime:standardFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.standardFillingAgent)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:weakFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.weakFillingAgent)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.terrae)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 295,
+          "outputExpr": "getModItem(BloodMagic.ID, \"standardFillingAgent\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r045"
+    },
+    {
+      "baseIndex": 21,
+      "sourceLine": 1686,
+      "output": {
+        "item": "AWWayofTime:enhancedFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.enhancedFillingAgent)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.standardFillingAgent)"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.aquasalus)"
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.magicales)"
+        }
+      ],
+      "amountNeeded": 25,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 296,
+          "outputExpr": "getModItem(BloodMagic.ID, \"enhancedFillingAgent\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r046"
+    },
+    {
+      "baseIndex": 22,
+      "sourceLine": 1692,
+      "output": {
+        "item": "AWWayofTime:activationCrystal",
+        "damage": 1,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.activationCrystal, 1, 1)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:activationCrystal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.activationCrystal, 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:demonBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.demonBloodShard)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "incendiumStack"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "aquasalusStack"
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "aetherStack"
+        }
+      ],
+      "amountNeeded": 100,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 294,
+          "outputExpr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 1)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r044"
+    },
+    {
+      "baseIndex": 23,
+      "sourceLine": 1698,
+      "output": {
+        "item": "AWWayofTime:activationCrystal",
+        "damage": 1,
+        "count": 1,
+        "expr": "new ItemStack(ModItems.activationCrystal, 1, 1)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:activationCrystal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.activationCrystal, 1, 0)"
+        },
+        {
+          "item": "minecraft:nether_star",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.nether_star)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "incendiumStack"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "aquasalusStack"
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "aetherStack"
+        }
+      ],
+      "amountNeeded": 100,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 294,
+          "outputExpr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 1)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r044"
+    },
+    {
+      "baseIndex": 24,
+      "sourceLine": 1705,
+      "output": {
+        "item": "minecraft:web",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Blocks.web)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.string)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.string)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.string)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.string)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.string)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 275,
+          "outputExpr": "getModItem(Minecraft.ID, \"web\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r034"
+    },
+    {
+      "baseIndex": 25,
+      "sourceLine": 1711,
+      "output": {
+        "item": "minecraft:gunpowder",
+        "damage": 0,
+        "count": 2,
+        "expr": "new ItemStack(Items.gunpowder, 2, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal)"
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r001",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 26,
+      "sourceLine": 1717,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 3,
+        "count": 2,
+        "expr": "strengthenedCatalystStackCrafted"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "simpleCatalystStack"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.dye, 1, 15)"
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.nether_wart)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 299,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r047"
+    },
+    {
+      "baseIndex": 27,
+      "sourceLine": 1723,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 0,
+        "count": 1,
+        "expr": "offensaStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "incendiumStack"
+        },
+        {
+          "item": "minecraft:arrow",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.arrow)"
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.flint)"
+        },
+        {
+          "item": "minecraft:arrow",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.arrow)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 307,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r054"
+    },
+    {
+      "baseIndex": 28,
+      "sourceLine": 1729,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 1,
+        "count": 1,
+        "expr": "praesidiumStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:tennebrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "tennebraeStack"
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "ironIngotStack"
+        },
+        {
+          "item": "minecraft:web",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.web)"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 308,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 1)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r055"
+    },
+    {
+      "baseIndex": 29,
+      "sourceLine": 1735,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 2,
+        "count": 1,
+        "expr": "orbisTerraeStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "terraeStack"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        },
+        {
+          "item": "minecraft:netherrack",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.netherrack)"
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 309,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 2)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r056"
+    },
+    {
+      "baseIndex": 30,
+      "sourceLine": 1741,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 4,
+        "count": 1,
+        "expr": "concentratedCatalystStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 5,
+          "count": 1,
+          "wildcard": false,
+          "expr": "fracturedBoneStack"
+        },
+        {
+          "item": "minecraft:gold_nugget",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "goldNuggetStack"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 300,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 4)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r048"
+    },
+    {
+      "baseIndex": 31,
+      "sourceLine": 1746,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 5,
+        "count": 4,
+        "expr": "fracturedBoneStackCrafted"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.bone)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.bone)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.bone)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.bone)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 276,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 5)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r035"
+    },
+    {
+      "baseIndex": 32,
+      "sourceLine": 1752,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 6,
+        "count": 1,
+        "expr": "virtusStack"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 310,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 6)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r057"
+    },
+    {
+      "baseIndex": 33,
+      "sourceLine": 1758,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 7,
+        "count": 1,
+        "expr": "reductusStack"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "redstoneStack"
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "goldIngotStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.soul_sand)"
+        },
+        {
+          "item": "minecraft:carrot",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.carrot)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 311,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 7)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r058"
+    },
+    {
+      "baseIndex": 34,
+      "sourceLine": 1764,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 8,
+        "count": 1,
+        "expr": "potentiaStack"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "glowstoneDustStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "strengthenedCatalystStack"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "lapisStack"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "lapisStack"
+        },
+        {
+          "item": "minecraft:quartz",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.quartz)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 312,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 8)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r059"
+    },
+    {
+      "baseIndex": 35,
+      "sourceLine": 2462,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 15,
+        "count": 2,
+        "expr": "crackedRunicPlateStackCrafted"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "imbuedSlateStack"
+        },
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "imbuedSlateStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "concentratedCatalystStack"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 4,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 303,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 15)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r050"
+    },
+    {
+      "baseIndex": 36,
+      "sourceLine": 2468,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 16,
+        "count": 1,
+        "expr": "runicPlateStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false,
+          "expr": "crackedRunicPlateStack"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "terraeStack"
+        }
+      ],
+      "amountNeeded": 30,
+      "bloodOrbLevel": 5,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 304,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 16)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r051"
+    },
+    {
+      "baseIndex": 37,
+      "sourceLine": 2469,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 17,
+        "count": 1,
+        "expr": "imbuedRunicPlateStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "magicalesStack"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "incendiumStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false,
+          "expr": "runicPlateStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false,
+          "expr": "runicPlateStack"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "aquasalusStack"
+        }
+      ],
+      "amountNeeded": 100,
+      "bloodOrbLevel": 5,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 305,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 17)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r052"
+    },
+    {
+      "baseIndex": 38,
+      "sourceLine": 2474,
+      "output": {
+        "item": "AWWayofTime:itemComplexSpellCrystal",
+        "damage": 0,
+        "count": 1,
+        "expr": "complexSpellCrystalStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:blankSpell",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(ModItems.blankSpell)"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "weakBloodShardStack"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "weakBloodShardStack"
+        },
+        {
+          "item": "minecraft:diamond",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "diamondStack"
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "goldIngotStack"
+        }
+      ],
+      "amountNeeded": 50,
+      "bloodOrbLevel": 3,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 301,
+          "outputExpr": "getModItem(BloodMagic.ID, \"itemComplexSpellCrystal\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r049"
+    },
+    {
+      "baseIndex": 39,
+      "sourceLine": 2480,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 30,
+        "count": 1,
+        "expr": "soulRunicPlateStack"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 17,
+          "count": 1,
+          "wildcard": false,
+          "expr": "imbuedRunicPlateStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false,
+          "expr": "soulShardStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false,
+          "expr": "soulShardStack"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "weakBloodShardStack"
+        },
+        {
+          "item": "minecraft:diamond",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "diamondStack"
+        }
+      ],
+      "amountNeeded": 150,
+      "bloodOrbLevel": 6,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 306,
+          "outputExpr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 30)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r053"
+    },
+    {
+      "baseIndex": 40,
+      "sourceLine": 3113,
+      "output": {
+        "item": "minecraft:flint",
+        "damage": 0,
+        "count": 2,
+        "expr": "new ItemStack(Items.flint, 2, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:gravel",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.gravel)"
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.flint)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r002",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 41,
+      "sourceLine": 3118,
+      "output": {
+        "item": "minecraft:grass",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Blocks.grass)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:dirt",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.dirt)"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.dye, 1, 15)"
+        },
+        {
+          "item": "minecraft:wheat_seeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.wheat_seeds)"
+        },
+        {
+          "item": "minecraft:wheat_seeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.wheat_seeds)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r003",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 42,
+      "sourceLine": 3124,
+      "output": {
+        "item": "minecraft:leather",
+        "damage": 0,
+        "count": 3,
+        "expr": "new ItemStack(Items.leather, 3, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.rotten_flesh)"
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.rotten_flesh)"
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.rotten_flesh)"
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.flint)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 277,
+          "outputExpr": "getModItem(Minecraft.ID, \"leather\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r036"
+    },
+    {
+      "baseIndex": 43,
+      "sourceLine": 3130,
+      "output": {
+        "item": "minecraft:bread",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Items.bread)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:wheat",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.wheat)"
+        },
+        {
+          "item": "minecraft:sugar",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.sugar)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r004",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 44,
+      "sourceLine": 3135,
+      "output": {
+        "item": "minecraft:fire_charge",
+        "damage": 0,
+        "count": 5,
+        "expr": "new ItemStack(Items.fire_charge, 5, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:coal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal)"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.blaze_powder)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        }
+      ],
+      "amountNeeded": 3,
+      "bloodOrbLevel": 1,
+      "removedByScript": true,
+      "removalCalls": [
+        {
+          "file": "ScriptBloodMagic.java",
+          "line": 278,
+          "outputExpr": "getModItem(Minecraft.ID, \"fire_charge\", 1, 0)"
+        }
+      ],
+      "status": "removed_replaced",
+      "finalRecipeId": null,
+      "replacedByRecipeId": "r037"
+    },
+    {
+      "baseIndex": 45,
+      "sourceLine": 3140,
+      "output": {
+        "item": "minecraft:sand",
+        "damage": 0,
+        "count": 2,
+        "expr": "new ItemStack(Blocks.sand, 2, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:cobblestone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.cobblestone)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r005",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 46,
+      "sourceLine": 3145,
+      "output": {
+        "item": "minecraft:clay",
+        "damage": 0,
+        "count": 4,
+        "expr": "new ItemStack(Blocks.clay, 4, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "new ItemStack(Blocks.hardened_clay, 1, craftingConstant)"
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "new ItemStack(Blocks.hardened_clay, 1, craftingConstant)"
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "new ItemStack(Blocks.hardened_clay, 1, craftingConstant)"
+        },
+        {
+          "item": "minecraft:hardened_clay",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "new ItemStack(Blocks.hardened_clay, 1, craftingConstant)"
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r006",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 47,
+      "sourceLine": 3153,
+      "output": {
+        "item": "minecraft:string",
+        "damage": 0,
+        "count": 4,
+        "expr": "new ItemStack(Items.string, 4, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:wool",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "new ItemStack(Blocks.wool, 1, craftingConstant)"
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.flint)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r007",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 48,
+      "sourceLine": 3158,
+      "output": {
+        "item": "minecraft:gravel",
+        "damage": 0,
+        "count": 2,
+        "expr": "new ItemStack(Blocks.gravel, 2, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:stone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.stone)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "gunpowderStack"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r008",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 49,
+      "sourceLine": 3163,
+      "output": {
+        "item": "minecraft:obsidian",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Blocks.obsidian)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        },
+        {
+          "item": "minecraft:lava_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "lavaBucketStack"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r009",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 50,
+      "sourceLine": 3169,
+      "output": {
+        "item": "minecraft:paper",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Items.paper)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:reeds",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.reeds)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r010",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 51,
+      "sourceLine": 3170,
+      "output": {
+        "item": "minecraft:soul_sand",
+        "damage": 0,
+        "count": 3,
+        "expr": "new ItemStack(Blocks.soul_sand, 3, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        },
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "weakBloodShardStack"
+        }
+      ],
+      "amountNeeded": 3,
+      "bloodOrbLevel": 3,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r011",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 52,
+      "sourceLine": 3176,
+      "output": {
+        "item": "minecraft:mycelium",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Blocks.mycelium, 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:grass",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.grass)"
+        },
+        {
+          "item": "minecraft:brown_mushroom",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.brown_mushroom)"
+        },
+        {
+          "item": "minecraft:red_mushroom",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.red_mushroom)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r012",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 53,
+      "sourceLine": 3182,
+      "output": {
+        "item": "minecraft:ice",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Blocks.ice)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        },
+        {
+          "item": "minecraft:snowball",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.snowball)"
+        }
+      ],
+      "amountNeeded": 2,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r013",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 54,
+      "sourceLine": 3187,
+      "output": {
+        "item": "minecraft:potion",
+        "damage": 0,
+        "count": 1,
+        "expr": "new ItemStack(Items.potionitem, 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glass_bottle",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.glass_bottle)"
+        },
+        {
+          "item": "minecraft:cactus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.cactus)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r014",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 55,
+      "sourceLine": 3192,
+      "output": {
+        "item": "minecraft:water_bucket",
+        "damage": 0,
+        "count": 1,
+        "expr": "waterBucketStack"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "emptyBucketStack"
+        },
+        {
+          "item": "minecraft:cactus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.cactus)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r015",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 56,
+      "sourceLine": 3197,
+      "output": {
+        "item": "minecraft:glass_bottle",
+        "damage": 0,
+        "count": 3,
+        "expr": "new ItemStack(Items.glass_bottle, 3)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "glassStack"
+        },
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "glassStack"
+        },
+        {
+          "item": "minecraft:glass",
+          "damage": 32767,
+          "count": 1,
+          "wildcard": true,
+          "expr": "glassStack"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r016",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 57,
+      "sourceLine": 3202,
+      "output": {
+        "item": "minecraft:ghast_tear",
+        "damage": 0,
+        "count": 2,
+        "expr": "new ItemStack(Items.ghast_tear, 2)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:ghast_tear",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "ghastTearStack"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "concentratedCatalystStack"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "weakBloodShardStack"
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.soul_sand)"
+        },
+        {
+          "item": "minecraft:soul_sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.soul_sand)"
+        }
+      ],
+      "amountNeeded": 100,
+      "bloodOrbLevel": 5,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r017",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 58,
+      "sourceLine": 3208,
+      "output": {
+        "item": "minecraft:coal",
+        "damage": 0,
+        "count": 5,
+        "expr": "new ItemStack(Items.coal, 5)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal, 1, 1)"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal, 1, 1)"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal, 1, 1)"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal, 1, 1)"
+        },
+        {
+          "item": "minecraft:coal",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Items.coal, 1, 1)"
+        }
+      ],
+      "amountNeeded": 1,
+      "bloodOrbLevel": 1,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r018",
+      "replacedByRecipeId": null
+    },
+    {
+      "baseIndex": 59,
+      "sourceLine": 3215,
+      "output": {
+        "item": "minecraft:clay_ball",
+        "damage": 0,
+        "count": 4,
+        "expr": "new ItemStack(Items.clay_ball, 4)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:sand",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "new ItemStack(Blocks.sand)"
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "waterBucketStack"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 2,
+      "removedByScript": false,
+      "removalCalls": [],
+      "status": "survives",
+      "finalRecipeId": "r019",
+      "replacedByRecipeId": null
+    }
+  ],
+  "coreModRegistrations": [
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 1,
+      "sourceLine": 4456,
+      "output": {
+        "item": "AWWayofTime:largeBloodStoneBrick",
+        "damage": 0,
+        "count": 4,
+        "expr": "getModItem(BloodMagic.ID, \"largeBloodStoneBrick\", 4, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"ritualStone\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"ritualStone\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"ritualStone\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:ritualStone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"ritualStone\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBloodShard\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 25,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r020",
+      "origin": "gtnh_coremod_new"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 2,
+      "sourceLine": 4464,
+      "output": {
+        "item": "AWWayofTime:simpleCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "Thaumcraft:ItemEssence",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Thaumcraft.ID, \"ItemEssence\", 1, 0)"
+        },
+        {
+          "item": "Genetics:misc",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Genetics.ID, \"misc\", 1, 4)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"redstone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 1,
+      "finalRecipeId": "r021",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 3,
+      "sourceLine": 4471,
+      "output": {
+        "item": "AWWayofTime:crystallos",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"crystallos\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "BiomesOPlenty:hardIce",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BiomesOPlenty.ID, \"hardIce\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ice, 1L)",
+          "oreDict": "dustIce"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ice, 1L)",
+          "oreDict": "dustIce"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ice, 1L)",
+          "oreDict": "dustIce"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r022",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 4,
+      "sourceLine": 4480,
+      "output": {
+        "item": "AWWayofTime:sanctus",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"sanctus\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2351,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.RoseGold, 1L)",
+          "oreDict": "dustRoseGold"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2890,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Glass, 1L)",
+          "oreDict": "dustGlass"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r023",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 5,
+      "sourceLine": 4489,
+      "output": {
+        "item": "AWWayofTime:weakFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"weakFillingAgent\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"redstone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"nether_wart\", 1, 0)"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"blaze_powder\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r024",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 6,
+      "sourceLine": 4496,
+      "output": {
+        "item": "AWWayofTime:weakBindingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2020,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Silicon, 1L)",
+          "oreDict": "dustSilicon"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2805,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Clay, 1L)",
+          "oreDict": "dustClay"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2805,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Clay, 1L)",
+          "oreDict": "dustClay"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r025",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 7,
+      "sourceLine": 4505,
+      "output": {
+        "item": "AWWayofTime:mundaneLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"mundaneLengtheningCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Titanium, 1L)",
+          "oreDict": "dustTitanium"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"redstone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:redstone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"redstone\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r026",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 8,
+      "sourceLine": 4513,
+      "output": {
+        "item": "AWWayofTime:averageLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"averageLengtheningCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"standardBindingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"mundaneLengtheningCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:mundaneLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"mundaneLengtheningCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        }
+      ],
+      "amountNeeded": 60,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r027",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 9,
+      "sourceLine": 4521,
+      "output": {
+        "item": "AWWayofTime:greaterLengtheningCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"greaterLengtheningCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"averageLengtheningCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:averageLengtheningCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"averageLengtheningCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        }
+      ],
+      "amountNeeded": 80,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r028",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 10,
+      "sourceLine": 4529,
+      "output": {
+        "item": "AWWayofTime:mundanePowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"mundanePowerCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Titanium, 1L)",
+          "oreDict": "dustTitanium"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"glowstone_dust\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r029",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 11,
+      "sourceLine": 4538,
+      "output": {
+        "item": "AWWayofTime:averagePowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"averagePowerCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"standardBindingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"mundanePowerCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:mundanePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"mundanePowerCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        }
+      ],
+      "amountNeeded": 60,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r030",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 12,
+      "sourceLine": 4546,
+      "output": {
+        "item": "AWWayofTime:greaterPowerCatalyst",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"greaterPowerCatalyst\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"averagePowerCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:averagePowerCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"averagePowerCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        }
+      ],
+      "amountNeeded": 80,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r031",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 13,
+      "sourceLine": 4554,
+      "output": {
+        "item": "AWWayofTime:standardBindingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"standardBindingAgent\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2028,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Titanium, 1L)",
+          "oreDict": "dustTitanium"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBindingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBindingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:sanctus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"sanctus\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:crystallos",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"crystallos\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r032",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 14,
+      "sourceLine": 4562,
+      "output": {
+        "item": "AWWayofTime:aether",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"aether\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "EMT:EMTItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(ElectroMagicTools.ID, \"EMTItems\", 1, 8)"
+        },
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"feather\", 1, 0)"
+        },
+        {
+          "item": "minecraft:feather",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"feather\", 1, 0)"
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"ghast_tear\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r033",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 15,
+      "sourceLine": 4570,
+      "output": {
+        "item": "minecraft:web",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(Minecraft.ID, \"web\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"string\", 1, 0)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"string\", 1, 0)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"string\", 1, 0)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"string\", 1, 0)"
+        },
+        {
+          "item": "minecraft:string",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"string\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 1,
+      "finalRecipeId": "r034",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 16,
+      "sourceLine": 4577,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 5,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 5)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"bone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"bone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"bone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:bone",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"bone\", 1, 0)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 5,
+      "bloodOrbLevel": 1,
+      "finalRecipeId": "r035",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 17,
+      "sourceLine": 4584,
+      "output": {
+        "item": "minecraft:leather",
+        "damage": 0,
+        "count": 3,
+        "expr": "getModItem(Minecraft.ID, \"leather\", 3, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"rotten_flesh\", 1, 0)"
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"rotten_flesh\", 1, 0)"
+        },
+        {
+          "item": "minecraft:rotten_flesh",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"rotten_flesh\", 1, 0)"
+        },
+        {
+          "item": "minecraft:water_bucket",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"water_bucket\", 1, 0)"
+        },
+        {
+          "item": "minecraft:flint",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"flint\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 6,
+      "bloodOrbLevel": 1,
+      "finalRecipeId": "r036",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 18,
+      "sourceLine": 4591,
+      "output": {
+        "item": "minecraft:fire_charge",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(Minecraft.ID, \"fire_charge\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"blaze_powder\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2535,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Coal, 1L)",
+          "oreDict": "dustCoal"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 9,
+      "bloodOrbLevel": 1,
+      "finalRecipeId": "r037",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 19,
+      "sourceLine": 4598,
+      "output": {
+        "item": "AWWayofTime:incendium",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2541,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.InfusedFire, 1L)",
+          "oreDict": "dustInfusedFire"
+        },
+        {
+          "item": "minecraft:blaze_powder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"blaze_powder\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 1347,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dustSmall, Materials.Firestone, 1L)",
+          "oreDict": "dustSmallFirestone"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2807,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Netherrack, 1L)",
+          "oreDict": "dustNetherrack"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r038",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 20,
+      "sourceLine": 4607,
+      "output": {
+        "item": "AWWayofTime:magicales",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "Thaumcraft:ItemResource",
+          "damage": 1,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Thaumcraft.ID, \"ItemResource\", 1, 1)"
+        },
+        {
+          "item": "Thaumcraft:ItemResource",
+          "damage": 14,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Thaumcraft.ID, \"ItemResource\", 1, 14)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2330,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Thaumium, 1L)",
+          "oreDict": "dustThaumium"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r039",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 21,
+      "sourceLine": 4616,
+      "output": {
+        "item": "AWWayofTime:crepitous",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"crepitous\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:blankSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"blankSlate\", 1, 0)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        },
+        {
+          "item": "minecraft:gunpowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"gunpowder\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:blankSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"blankSlate\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r040",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 22,
+      "sourceLine": 4624,
+      "output": {
+        "item": "AWWayofTime:terrae",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "appliedenergistics2:item.ItemMultiMaterial",
+          "damage": 45,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(AppliedEnergistics2.ID, \"item.ItemMultiMaterial\", 1, 45)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2935,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.BasalticMineralSand, 1L)",
+          "oreDict": "dustBasalticMineralSand"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2936,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.GraniticMineralSand, 1L)",
+          "oreDict": "dustGraniticMineralSand"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2804,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Obsidian, 1L)",
+          "oreDict": "dustObsidian"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r041",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 23,
+      "sourceLine": 4633,
+      "output": {
+        "item": "AWWayofTime:aquasalus",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "Natura:waterdrop",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Natura.ID, \"waterdrop\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2543,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.InfusedWater, 1L)",
+          "oreDict": "dustInfusedWater"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2543,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.InfusedWater, 1L)",
+          "oreDict": "dustInfusedWater"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"dye\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r042",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 24,
+      "sourceLine": 4641,
+      "output": {
+        "item": "AWWayofTime:tennebrae",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"tennebrae\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2804,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Obsidian, 1L)",
+          "oreDict": "dustObsidian"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2535,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Coal, 1L)",
+          "oreDict": "dustCoal"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2536,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Charcoal, 1L)",
+          "oreDict": "dustCharcoal"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2538,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Lignite, 1L)",
+          "oreDict": "dustLignite"
+        },
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r043",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 25,
+      "sourceLine": 4650,
+      "output": {
+        "item": "AWWayofTime:activationCrystal",
+        "damage": 1,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 1)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:activationCrystal",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"activationCrystal\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:demonBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"demonBloodShard\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aether\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 500,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r044",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 26,
+      "sourceLine": 4658,
+      "output": {
+        "item": "AWWayofTime:standardFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"standardFillingAgent\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:weakFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakFillingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r045",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 27,
+      "sourceLine": 4664,
+      "output": {
+        "item": "AWWayofTime:enhancedFillingAgent",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"enhancedFillingAgent\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:standardFillingAgent",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"standardFillingAgent\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:crystallos",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"crystallos\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:aether",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aether\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:sanctus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"sanctus\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 60,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r046",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 28,
+      "sourceLine": 4671,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 3,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:simpleCatalyst",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"simpleCatalyst\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "minecraft:dye",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"dye\", 1, 15)"
+        },
+        {
+          "item": "minecraft:nether_wart",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Minecraft.ID, \"nether_wart\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 15,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r047",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 29,
+      "sourceLine": 4678,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 4,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 4)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 8)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 8,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 8)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 5,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 5)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 1086,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dustSmall, Materials.Gold, 1L)",
+          "oreDict": "dustSmallGold"
+        }
+      ],
+      "amountNeeded": 30,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r048",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 30,
+      "sourceLine": 4687,
+      "output": {
+        "item": "AWWayofTime:itemComplexSpellCrystal",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"itemComplexSpellCrystal\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:blankSpell",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"blankSpell\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBloodShard\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBloodShard\", 1, 0)"
+        },
+        {
+          "item": "dreamcraft:EngravedGoldChip",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "NHItemList.EngravedGoldChip.get(1)"
+        },
+        {
+          "item": "dreamcraft:EngravedDiamondCrystalChip",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "NHItemList.EngravedDiamondCrystalChip.get()"
+        }
+      ],
+      "amountNeeded": 150,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r049",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 31,
+      "sourceLine": 4695,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 15,
+        "count": 2,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 2, 15)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 4,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 4)"
+        },
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"imbuedSlate\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:imbuedSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"imbuedSlate\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 4,
+      "finalRecipeId": "r050",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 32,
+      "sourceLine": 4702,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 16,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 16)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 15,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 15)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:demonicSlate",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"demonicSlate\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 60,
+      "bloodOrbLevel": 5,
+      "finalRecipeId": "r051",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 33,
+      "sourceLine": 4709,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 17,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 17)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 27,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 27)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 16)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 16,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 16)"
+        },
+        {
+          "item": "AWWayofTime:aquasalus",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"aquasalus\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 120,
+      "bloodOrbLevel": 5,
+      "finalRecipeId": "r052",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 34,
+      "sourceLine": 4717,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseItems",
+        "damage": 30,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 30)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 17,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 17)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 29)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 29,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 29)"
+        },
+        {
+          "item": "AWWayofTime:weakBloodShard",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"weakBloodShard\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:bloodMagicBaseItems",
+          "damage": 27,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseItems\", 1, 27)"
+        }
+      ],
+      "amountNeeded": 250,
+      "bloodOrbLevel": 6,
+      "finalRecipeId": "r053",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 35,
+      "sourceLine": 4726,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 0,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 0)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:incendium",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"incendium\", 1, 0)"
+        },
+        {
+          "item": "TGregworks:tGregToolPartArrowHead",
+          "damage": 1520,
+          "count": 1,
+          "wildcard": false,
+          "expr": "createItemStack( TinkersGregworks.ID, \"tGregToolPartArrowHead\", 1, 1520, \"{material:\\\"Titanium\\\"}\")",
+          "nbt": "{material:\"Titanium\"}"
+        },
+        {
+          "item": "TGregworks:tGregToolPartArrowHead",
+          "damage": 1520,
+          "count": 1,
+          "wildcard": false,
+          "expr": "createItemStack( TinkersGregworks.ID, \"tGregToolPartArrowHead\", 1, 1520, \"{material:\\\"Titanium\\\"}\")",
+          "nbt": "{material:\"Titanium\"}"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r054",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 36,
+      "sourceLine": 4744,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 1,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 1)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "AWWayofTime:tennebrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"tennebrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:tennebrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"tennebrae\", 1, 0)"
+        },
+        {
+          "item": "witchery:ingredient",
+          "damage": 56,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Witchery.ID, \"ingredient\", 1, 56)"
+        },
+        {
+          "item": "witchery:ingredient",
+          "damage": 56,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(Witchery.ID, \"ingredient\", 1, 56)"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r055",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 37,
+      "sourceLine": 4751,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 2,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 2)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "AWWayofTime:terrae",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"terrae\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2542,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.InfusedEarth, 1L)",
+          "oreDict": "dustInfusedEarth"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2542,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.InfusedEarth, 1L)",
+          "oreDict": "dustInfusedEarth"
+        }
+      ],
+      "amountNeeded": 20,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r056",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 38,
+      "sourceLine": 4759,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 6,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 6)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2346,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.FierySteel, 1L)",
+          "oreDict": "dustFierySteel"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2346,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.FierySteel, 1L)",
+          "oreDict": "dustFierySteel"
+        },
+        {
+          "item": "dreamcraft:ChargedCertusQuartzDust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "NHItemList.ChargedCertusQuartzDust.get()"
+        },
+        {
+          "item": "dreamcraft:ChargedCertusQuartzDust",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "NHItemList.ChargedCertusQuartzDust.get()"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r057",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 39,
+      "sourceLine": 4767,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 7,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 7)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ice, 1L)",
+          "oreDict": "dustIce"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2702,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Ice, 1L)",
+          "oreDict": "dustIce"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2379,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Soularium, 1L)",
+          "oreDict": "dustSoularium"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2379,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.Soularium, 1L)",
+          "oreDict": "dustSoularium"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r058",
+      "origin": "gtnh_coremod_replacement"
+    },
+    {
+      "sourceModule": "ScriptBloodMagic",
+      "sourceIndex": 40,
+      "sourceLine": 4776,
+      "output": {
+        "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+        "damage": 8,
+        "count": 1,
+        "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 8)"
+      },
+      "inputs": [
+        {
+          "item": "AWWayofTime:bloodMagicBaseAlchemyItems",
+          "damage": 3,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"bloodMagicBaseAlchemyItems\", 1, 3)"
+        },
+        {
+          "item": "IC2:itemDust2",
+          "damage": 2,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(IndustrialCraft2.ID, \"itemDust2\", 1, 2)"
+        },
+        {
+          "item": "IC2:itemDust2",
+          "damage": 2,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(IndustrialCraft2.ID, \"itemDust2\", 1, 2)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2367,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.VibrantAlloy, 1L)",
+          "oreDict": "dustVibrantAlloy"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2367,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.VibrantAlloy, 1L)",
+          "oreDict": "dustVibrantAlloy"
+        }
+      ],
+      "amountNeeded": 40,
+      "bloodOrbLevel": 3,
+      "finalRecipeId": "r059",
+      "origin": "gtnh_coremod_replacement"
+    }
+  ],
+  "efrRegistrations": [
+    {
+      "sourceModule": "ScriptEFR",
+      "sourceIndex": 1,
+      "sourceLine": 1444,
+      "output": {
+        "item": "etfuturum:shulker_shell",
+        "damage": 0,
+        "count": 8,
+        "expr": "getModItem(EtFuturumRequiem.ID, \"shulker_shell\", 8, 0)"
+      },
+      "inputs": [
+        {
+          "item": "thaumicbases:thauminiteHelmet",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(ThaumicBases.ID, \"thauminiteHelmet\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2406,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(\"dustCrystallinePinkSlime\", 1)",
+          "oreDict": "dustCrystallinePinkSlime"
+        },
+        {
+          "item": "ThaumicHorizons:golemPowder",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(ThaumicHorizons.ID, \"golemPowder\", 1, 0)"
+        },
+        {
+          "item": "gregtech:gt.metaitem.01",
+          "damage": 2208,
+          "count": 1,
+          "wildcard": false,
+          "expr": "GTOreDictUnificator.get(OrePrefixes.dust, Materials.ManaDiamond, 1L)",
+          "oreDict": "dustManaDiamond"
+        },
+        {
+          "item": "AWWayofTime:magicales",
+          "damage": 0,
+          "count": 1,
+          "wildcard": false,
+          "expr": "getModItem(BloodMagic.ID, \"magicales\", 1, 0)"
+        }
+      ],
+      "amountNeeded": 10,
+      "bloodOrbLevel": 2,
+      "finalRecipeId": "r060",
+      "origin": "gtnh_efr_new"
+    }
+  ]
+}
